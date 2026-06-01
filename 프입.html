@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glowpick - Home</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Noto Sans KR', sans-serif; background-color: #F7F7F2; color: #333; line-height: 1.6; }
+        a { text-decoration: none; color: inherit; }
+
+        /* 상단 헤더 네비게이션 */
+        header { background-color: #F7F7F2; border-bottom: 1px solid #D9D9D9; padding: 20px 40px; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 100; }
+        .logo { font-family: 'Playfair Display', serif; font-size: 28px; font-weight: bold; color: #6B8E23; }
+        .nav-menu { display: flex; list-style: none; gap: 30px; }
+        .nav-menu a { font-weight: 500; font-size: 16px; transition: color 0.3s; }
+        .nav-menu a:hover, .nav-menu a.active { color: #6B8E23; }
+
+        /* 히어로 섹션 */
+        .hero { background-color: #EADBC8; padding: 80px 40px; text-align: center; }
+        .hero-slogan { font-family: 'Playfair Display', serif; font-size: 45px; color: #6B8E23; margin-bottom: 20px; font-weight: 700; }
+        .hero-intro { font-size: 18px; max-width: 700px; margin: 0 auto 30px auto; color: #555; word-break: keep-all; }
+        .hero-btn { display: inline-block; background-color: #6B8E23; color: #FFFFFF; padding: 12px 30px; border-radius: 5px; font-weight: bold; }
+
+        .container { max-width: 1200px; margin: 0 auto; padding: 60px 20px; }
+        .section-title { font-size: 24px; margin-bottom: 10px; text-transform: uppercase; }
+        .section-subtitle { font-size: 14px; color: #777; margin-bottom: 30px; }
+
+        /* 요즘 뜨는 상품 */
+        .best-banner { background-color: #FFFFFF; border: 1px solid #D9D9D9; border-radius: 8px; padding: 30px; display: flex; align-items: center; justify-content: space-between; }
+        .best-info h3 { font-size: 22px; margin: 10px 0; }
+        .best-tags span { color: #6B8E23; margin-right: 8px; font-size: 14px; }
+
+        /* 피부 타입 가이드 */
+        .skin-guide-section { background-color: #F6D6D6; border-radius: 8px; padding: 40px; margin-top: 40px; text-align: center; }
+        .skin-guide-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; margin-top: 25px; }
+        .skin-type-box { background: #FFFFFF; padding: 20px; border-radius: 6px; text-align: left; }
+        .skin-type-box h4 { color: #6B8E23; margin-bottom: 8px; }
+
+        /* 푸터 */
+        footer { background-color: #D9D9D9; padding: 25px 20px; text-align: center; font-size: 12px; color: #666; margin-top: 60px; }
+        footer .footer-logo { font-family: 'Playfair Display', serif; font-size: 20px; font-weight: bold; color: #6B8E23; margin-bottom: 5px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">Glowpick</a>
+        <ul class="nav-menu">
+            <li><a href="/프론트엔드/Glow.html/스킨.html">SKINCARE</a></li>
+            <li><a href="/프론트엔드/Glow.html/선크림.html">SUNCARE</a></li>
+            <li><a href="/프론트엔드/Glow.html/쿠션,파데.html">BASE & CUSHION</a></li>
+            <li><a href="/프론트엔드/Glow.html/남성.html">MEN's</a></li>
+            <li><a href="/프론트엔드/Glow.html/about us.html">ABOUT US</a></li>
+        </ul>
+    </header>
+
+    <section class="hero">
+        <h1 class="hero-slogan">Your glow starts here.</h1>
+        <p class="hero-intro">화장품과 스킨케어가 아직 낯설고 어려운 입문자들을 위한 올리브영 기반의 뷰티 추천 가이드 웹사이트입니다.</p>
+        <a href="#how-to-know" class="hero-btn">How to know my Skin Type?</a>
+    </section>
+
+    <div class="container">
+        <section class="trending-section">
+            <h2 class="section-title">Trending Now</h2>
+            <p class="section-subtitle">요즘 가장 핫한 대세 선케어 추천 제품</p>
+            <div class="best-banner">
+                <div class="best-info">
+                    <p style="color:#6B8E23; font-weight:bold;">🏆 MD'S PICK BEST</p>
+                    <h3>라운드랩 자작나무 수분 선크림</h3>
+                    <div class="best-tags"><span>#유기자차</span> <span>#발림성</span> <span>#수분보습</span></div>
+                </div>
+                <div><span style="font-size: 20px; font-weight: bold;">25,000원</span></div>
+            </div>
+        </section>
+
+        <section id="how-to-know" class="skin-guide-section">
+            <h3>How to know my Skin Type</h3>
+            <div class="skin-guide-grid">
+                <div class="skin-type-box"><h4>#건성 (Dry)</h4><p>세안 후 얼굴이 전체적으로 심하게 당기고 각질이 잘 일어나는 타입</p></div>
+                <div class="skin-type-box"><h4>#지성 (Oily)</h4><p>기름기가 많아 번들거림이 심하고 트러블이 자주 발생하는 타입</p></div>
+                <div class="skin-type-box"><h4>#복합성 (Combination)</h4><p>T존은 번들거리는 지성, U존은 건조함을 느끼는 복합 타입</p></div>
+                <div class="skin-type-box"><h4>#수부지 (Dehydrated Oily)</h4><p>피부 표면은 번들거리지만 속은 수분이 부족하여 당기는 타입</p></div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <div class="footer-logo">Glowpick</div>
+        <p>© 2026 FrontFive Team. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
